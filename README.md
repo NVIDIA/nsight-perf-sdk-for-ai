@@ -21,7 +21,7 @@ The SDK can collect:
 - GPU power consumption; see [GPU power metrics](https://github.com/NVIDIA/nsight-perf-daemon/blob/main/README.md#gpu-power-metrics) for hardware, driver, and configuration requirements
 - GPU context-switch activity
 - NVTX marks and push-pop ranges
-- host, operating-system, memory, driver, and GPU information
+- Host, operating-system, memory, driver, and GPU information
 
 ### Configuration and export
 
@@ -159,7 +159,7 @@ For complete command-line details, see the [tool documentation](https://github.c
 
 NVIDIA Nsight Perf makes these compatibility guarantees:
 
-- **CUDA forward compatibility:** NVIDIA Nsight Perf release remains compatible with later CUDA Toolkit, runtime, and driver releases. Features introduced by a later CUDA release may require a newer NVIDIA Nsight Perf release and might not be collected or displayed by an older release.
+- **CUDA forward compatibility:** An NVIDIA Nsight Perf release remains compatible with later CUDA Toolkit, runtime, and driver releases. Features introduced by a later CUDA release may require a newer NVIDIA Nsight Perf release and might not be collected or displayed by an older release.
 - **Service-consumer compatibility:** service-connected NvTrace consumers and the NVIDIA Nsight Perf service are compatible across SDK releases in both directions. A newer consumer can connect to an older service, and an older consumer can connect to a newer service. Cross-version use provides the features understood by the participating versions; it does not make newer features available to an older component.
 
 ## Software Architecture
